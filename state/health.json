@@ -167,7 +167,7 @@
 "greenhouse:MongoDB": {
 "error": null,
 "last_ok": "2026-12-01T21:00Z",
-"roles": 425
+"roles": 400
 },
 "greenhouse:Observe.AI": {
 "error": null,
