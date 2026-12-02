@@ -97,7 +97,7 @@
 "greenhouse:Cloudbeds": {
 "error": null,
 "last_ok": "2026-12-02T21:00Z",
-"roles": 25
+"roles": 50
 },
 "greenhouse:Cloudflare": {
 "error": null,
@@ -355,7 +355,7 @@
 "roles": 25
 },
 "workday:Mastercard": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-02T21:00Z",
 "roles": 25
 },
@@ -375,7 +375,7 @@
 "roles": 25
 },
 "workday:Salesforce": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-02T21:00Z",
 "roles": 25
 },
