@@ -26,7 +26,7 @@
 },
 "Ather Energy": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "Atlan": {
 "ats": "ashby",
@@ -238,7 +238,7 @@
 },
 "Fyle": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "GitLab": {
 "ats": "greenhouse",
@@ -334,7 +334,7 @@
 },
 "Kapture CX": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "Keka": {
 "ats": null,
@@ -362,7 +362,7 @@
 },
 "M2P Fintech": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "Meesho": {
 "ats": "lever",
@@ -406,7 +406,7 @@
 },
 "OneCard": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "Patreon": {
 "ats": "ashby",
@@ -458,7 +458,7 @@
 },
 "Rocketlane": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "Rubrik": {
 "ats": "greenhouse",
@@ -528,7 +528,7 @@
 },
 "Sprinto": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "Stripe": {
 "ats": "greenhouse",
@@ -556,7 +556,7 @@
 },
 "Toplyne": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "Twilio": {
 "ats": "greenhouse",
@@ -618,7 +618,7 @@
 },
 "Vymo": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "Whatfix": {
 "ats": "smartrecruiters",
@@ -668,7 +668,7 @@
 },
 "Zluri": {
 "ats": null,
-"checked": "2026-11-27"
+"checked": "2026-12-04"
 },
 "Zscaler": {
 "ats": "greenhouse",
@@ -10569,6 +10569,7 @@
 "oracle:uber:305380": "2026-12-01T19:18Z",
 "oracle:uber:305401": "2026-12-03T07:52Z",
 "oracle:uber:305409": "2026-12-03T00:55Z",
+"oracle:uber:305444": "2026-12-04T00:03Z",
 "oracle:uber:305453": "2026-11-24T06:15Z",
 "oracle:uber:305455": "2026-12-01T05:16Z",
 "oracle:uber:305459": "2026-12-03T15:24Z",
