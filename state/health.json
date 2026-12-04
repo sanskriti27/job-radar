@@ -355,8 +355,8 @@
 "roles": 0
 },
 "workday:Adobe": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-04T02:00Z",
+"error": null,
+"last_ok": "2026-12-04T03:00Z",
 "roles": 25
 },
 "workday:Mastercard": {
@@ -380,12 +380,12 @@
 "roles": 25
 },
 "workday:Salesforce": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-04T03:00Z",
 "roles": 25
 },
 "workday:Target": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-04T03:00Z",
 "roles": 25
 }
