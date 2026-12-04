@@ -67,7 +67,7 @@
 "ashby:Snowflake": {
 "error": null,
 "last_ok": "2026-12-04T20:00Z",
-"roles": 375
+"roles": 400
 },
 "ashby:Tekion": {
 "error": null,
@@ -355,7 +355,7 @@
 "roles": 0
 },
 "workday:Adobe": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-04T20:00Z",
 "roles": 25
 },
@@ -365,8 +365,8 @@
 "roles": 25
 },
 "workday:NVIDIA": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-04T19:00Z",
+"error": null,
+"last_ok": "2026-12-04T20:00Z",
 "roles": 25
 },
 "workday:PayPal": {
@@ -375,8 +375,8 @@
 "roles": 0
 },
 "workday:Postman": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-04T19:00Z",
+"error": null,
+"last_ok": "2026-12-04T20:00Z",
 "roles": 25
 },
 "workday:Salesforce": {
