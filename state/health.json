@@ -85,7 +85,7 @@
 "roles": 0
 },
 "greenhouse:Abnormal Security": {
-"error": null,
+"error": "NotFound: https://job-boards.greenhouse.io/abnormalsecurity",
 "last_ok": "2026-12-04T16:00Z",
 "roles": 75
 },
@@ -207,7 +207,7 @@
 "greenhouse:Stripe": {
 "error": null,
 "last_ok": "2026-12-04T16:00Z",
-"roles": 725
+"roles": 750
 },
 "greenhouse:Twilio": {
 "error": null,
