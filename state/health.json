@@ -76,12 +76,12 @@
 },
 "atlassian:Atlassian": {
 "error": null,
-"last_ok": "2026-12-05T06:00Z",
+"last_ok": "2026-12-05T07:00Z",
 "roles": 200
 },
 "google:Google": {
 "error": null,
-"last_ok": "2026-12-05T06:00Z",
+"last_ok": "2026-12-05T07:00Z",
 "roles": 0
 },
 "greenhouse:Abnormal Security": {
@@ -281,12 +281,12 @@
 },
 "microsoft:Microsoft": {
 "error": null,
-"last_ok": "2026-12-05T06:00Z",
+"last_ok": "2026-12-05T07:00Z",
 "roles": 0
 },
 "oracle:Uber": {
 "error": null,
-"last_ok": "2026-12-05T06:00Z",
+"last_ok": "2026-12-05T07:00Z",
 "roles": 200
 },
 "recruitee:Gong": {
@@ -360,32 +360,32 @@
 "roles": 25
 },
 "workday:Mastercard": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": "HTTPError: 500 Server Error: Internal Server Error",
 "last_ok": "2026-12-05T06:00Z",
 "roles": 25
 },
 "workday:NVIDIA": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": "ReadTimeout: HTTPSConnectionPool(host='nvidia.wd5.myworkdayjobs.com', port=443):",
 "last_ok": "2026-12-05T06:00Z",
 "roles": 25
 },
 "workday:PayPal": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-05T06:00Z",
 "roles": 0
 },
 "workday:Postman": {
 "error": null,
-"last_ok": "2026-12-05T06:00Z",
+"last_ok": "2026-12-05T07:00Z",
 "roles": 25
 },
 "workday:Salesforce": {
 "error": null,
-"last_ok": "2026-12-05T06:00Z",
+"last_ok": "2026-12-05T07:00Z",
 "roles": 25
 },
 "workday:Target": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-05T06:00Z",
 "roles": 25
 }
