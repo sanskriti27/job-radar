@@ -355,12 +355,12 @@
 "roles": 0
 },
 "workday:Adobe": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-05T19:00Z",
+"error": null,
+"last_ok": "2026-12-05T22:00Z",
 "roles": 25
 },
 "workday:Mastercard": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-05T22:00Z",
 "roles": 25
 },
@@ -370,8 +370,8 @@
 "roles": 25
 },
 "workday:PayPal": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-05T21:00Z",
+"error": null,
+"last_ok": "2026-12-05T22:00Z",
 "roles": 0
 },
 "workday:Postman": {
