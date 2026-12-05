@@ -355,7 +355,7 @@
 "roles": 0
 },
 "workday:Adobe": {
-"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-05T05:00Z",
 "roles": 25
 },
@@ -376,16 +376,16 @@
 },
 "workday:Postman": {
 "error": null,
-"last_ok": "2026-12-05T07:00Z",
+"last_ok": "2026-12-05T08:00Z",
 "roles": 25
 },
 "workday:Salesforce": {
 "error": null,
-"last_ok": "2026-12-05T07:00Z",
+"last_ok": "2026-12-05T08:00Z",
 "roles": 25
 },
 "workday:Target": {
-"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-05T06:00Z",
 "roles": 25
 }
