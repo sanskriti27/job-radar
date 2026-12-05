@@ -361,12 +361,12 @@
 },
 "workday:Mastercard": {
 "error": null,
-"last_ok": "2026-12-05T00:00Z",
+"last_ok": "2026-12-05T01:00Z",
 "roles": 25
 },
 "workday:NVIDIA": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-05T00:00Z",
+"error": null,
+"last_ok": "2026-12-05T01:00Z",
 "roles": 25
 },
 "workday:PayPal": {
@@ -376,17 +376,17 @@
 },
 "workday:Postman": {
 "error": null,
-"last_ok": "2026-12-05T00:00Z",
+"last_ok": "2026-12-05T01:00Z",
 "roles": 25
 },
 "workday:Salesforce": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-05T00:00Z",
+"error": null,
+"last_ok": "2026-12-05T01:00Z",
 "roles": 25
 },
 "workday:Target": {
 "error": null,
-"last_ok": "2026-12-05T00:00Z",
+"last_ok": "2026-12-05T01:00Z",
 "roles": 25
 }
 }
