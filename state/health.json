@@ -355,8 +355,8 @@
 "roles": 0
 },
 "workday:Adobe": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-06T03:00Z",
+"error": null,
+"last_ok": "2026-12-06T04:00Z",
 "roles": 25
 },
 "workday:Mastercard": {
