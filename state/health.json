@@ -207,7 +207,7 @@
 "greenhouse:Stripe": {
 "error": null,
 "last_ok": "2026-12-07T14:00Z",
-"roles": 750
+"roles": 725
 },
 "greenhouse:Twilio": {
 "error": null,
@@ -360,7 +360,7 @@
 "roles": 25
 },
 "workday:Mastercard": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-07T14:00Z",
 "roles": 25
 },
