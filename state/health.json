@@ -137,7 +137,7 @@
 "greenhouse:Faire": {
 "error": null,
 "last_ok": "2026-12-07T20:00Z",
-"roles": 50
+"roles": 75
 },
 "greenhouse:GitLab": {
 "error": null,
@@ -360,8 +360,8 @@
 "roles": 25
 },
 "workday:Mastercard": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-07T19:00Z",
+"error": null,
+"last_ok": "2026-12-07T20:00Z",
 "roles": 25
 },
 "workday:NVIDIA": {
