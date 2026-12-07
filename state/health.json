@@ -370,7 +370,7 @@
 "roles": 25
 },
 "workday:PayPal": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-07T00:00Z",
 "roles": 0
 },
@@ -385,7 +385,7 @@
 "roles": 25
 },
 "workday:Target": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-07T00:00Z",
 "roles": 25
 }
