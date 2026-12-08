@@ -67,7 +67,7 @@
 "ashby:Snowflake": {
 "error": null,
 "last_ok": "2026-12-08T20:00Z",
-"roles": 375
+"roles": 400
 },
 "ashby:Tekion": {
 "error": null,
@@ -360,8 +360,8 @@
 "roles": 25
 },
 "workday:Mastercard": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-08T18:00Z",
+"error": null,
+"last_ok": "2026-12-08T20:00Z",
 "roles": 25
 },
 "workday:NVIDIA": {
@@ -370,8 +370,8 @@
 "roles": 25
 },
 "workday:PayPal": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-08T18:00Z",
+"error": null,
+"last_ok": "2026-12-08T20:00Z",
 "roles": 0
 },
 "workday:Postman": {
