@@ -76,12 +76,12 @@
 },
 "atlassian:Atlassian": {
 "error": null,
-"last_ok": "2026-12-08T23:00Z",
+"last_ok": "2026-12-09T00:00Z",
 "roles": 200
 },
 "google:Google": {
 "error": null,
-"last_ok": "2026-12-08T23:00Z",
+"last_ok": "2026-12-09T00:00Z",
 "roles": 0
 },
 "greenhouse:Abnormal Security": {
@@ -281,12 +281,12 @@
 },
 "microsoft:Microsoft": {
 "error": null,
-"last_ok": "2026-12-08T23:00Z",
+"last_ok": "2026-12-09T00:00Z",
 "roles": 0
 },
 "oracle:Uber": {
 "error": null,
-"last_ok": "2026-12-08T23:00Z",
+"last_ok": "2026-12-09T00:00Z",
 "roles": 200
 },
 "recruitee:Gong": {
@@ -370,8 +370,8 @@
 "roles": 25
 },
 "workday:PayPal": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-08T23:00Z",
+"error": null,
+"last_ok": "2026-12-09T00:00Z",
 "roles": 0
 },
 "workday:Postman": {
@@ -385,7 +385,7 @@
 "roles": 25
 },
 "workday:Target": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-09T00:00Z",
 "roles": 25
 }
