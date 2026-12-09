@@ -385,8 +385,8 @@
 "roles": 25
 },
 "workday:Target": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-09T01:00Z",
+"error": null,
+"last_ok": "2026-12-09T03:00Z",
 "roles": 25
 }
 }
