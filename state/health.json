@@ -340,17 +340,17 @@
 "roles": 25
 },
 "workable:Awesome Motive": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-10T20:00Z",
 "roles": 0
 },
 "workable:DeepSource": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-10T20:00Z",
 "roles": 50
 },
 "workable:Leena AI": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-10T20:00Z",
 "roles": 0
 },
@@ -360,8 +360,8 @@
 "roles": 25
 },
 "workday:Mastercard": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-10T19:00Z",
+"error": null,
+"last_ok": "2026-12-10T20:00Z",
 "roles": 25
 },
 "workday:NVIDIA": {
