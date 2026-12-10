@@ -372,7 +372,7 @@
 "workday:PayPal": {
 "error": null,
 "last_ok": "2026-12-10T10:00Z",
-"roles": 0
+"roles": 25
 },
 "workday:Postman": {
 "error": null,
@@ -385,7 +385,7 @@
 "roles": 25
 },
 "workday:Target": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-10T10:00Z",
 "roles": 25
 }
