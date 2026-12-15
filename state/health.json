@@ -77,7 +77,7 @@
 "atlassian:Atlassian": {
 "error": null,
 "last_ok": "2026-12-15T00:00Z",
-"roles": 175
+"roles": 200
 },
 "google:Google": {
 "error": null,
@@ -365,7 +365,7 @@
 "roles": 25
 },
 "workday:NVIDIA": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-15T00:00Z",
 "roles": 25
 },
@@ -385,7 +385,7 @@
 "roles": 25
 },
 "workday:Target": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-15T00:00Z",
 "roles": 25
 }
