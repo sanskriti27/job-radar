@@ -355,7 +355,7 @@
 "roles": 0
 },
 "workday:Adobe": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-16T02:00Z",
 "roles": 25
 },
@@ -365,7 +365,7 @@
 "roles": 25
 },
 "workday:NVIDIA": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-16T02:00Z",
 "roles": 25
 },
@@ -376,17 +376,17 @@
 },
 "workday:Postman": {
 "error": null,
-"last_ok": "2026-12-16T02:00Z",
+"last_ok": "2026-12-16T03:00Z",
 "roles": 25
 },
 "workday:Salesforce": {
 "error": null,
-"last_ok": "2026-12-16T02:00Z",
+"last_ok": "2026-12-16T03:00Z",
 "roles": 25
 },
 "workday:Target": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-16T01:00Z",
+"error": null,
+"last_ok": "2026-12-16T03:00Z",
 "roles": 25
 }
 }
