@@ -172,7 +172,7 @@
 "greenhouse:MongoDB": {
 "error": null,
 "last_ok": "2026-12-18T08:00Z",
-"roles": 425
+"roles": 450
 },
 "greenhouse:Observe.AI": {
 "error": null,
@@ -337,7 +337,7 @@
 "smartrecruiters:Wise": {
 "error": null,
 "last_ok": "2026-12-18T08:00Z",
-"roles": 0
+"roles": 25
 },
 "workable:Awesome Motive": {
 "error": null,
