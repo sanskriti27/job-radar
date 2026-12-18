@@ -81,7 +81,7 @@
 },
 "google:Google": {
 "error": null,
-"last_ok": "2026-12-18T13:00Z",
+"last_ok": "2026-12-18T14:00Z",
 "roles": 0
 },
 "greenhouse:Abnormal Security": {
@@ -281,7 +281,7 @@
 },
 "microsoft:Microsoft": {
 "error": null,
-"last_ok": "2026-12-18T13:00Z",
+"last_ok": "2026-12-18T14:00Z",
 "roles": 0
 },
 "oracle:Uber": {
@@ -365,8 +365,8 @@
 "roles": 25
 },
 "workday:NVIDIA": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2026-12-18T11:00Z",
+"error": null,
+"last_ok": "2026-12-18T14:00Z",
 "roles": 25
 },
 "workday:PayPal": {
@@ -376,16 +376,16 @@
 },
 "workday:Postman": {
 "error": null,
-"last_ok": "2026-12-18T13:00Z",
+"last_ok": "2026-12-18T14:00Z",
 "roles": 25
 },
 "workday:Salesforce": {
 "error": null,
-"last_ok": "2026-12-18T13:00Z",
+"last_ok": "2026-12-18T14:00Z",
 "roles": 25
 },
 "workday:Target": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-18T13:00Z",
 "roles": 25
 }
