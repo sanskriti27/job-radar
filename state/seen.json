@@ -22,11 +22,11 @@
 },
 "Arcesium": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Ather Energy": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Atlan": {
 "ats": "ashby",
@@ -60,7 +60,7 @@
 },
 "BrowserStack": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Buffer": {
 "ats": "ashby",
@@ -92,7 +92,7 @@
 },
 "Chargebee": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Cloudbeds": {
 "ats": "greenhouse",
@@ -108,15 +108,15 @@
 },
 "Cohesity": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "CoinDCX": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "CoinSwitch": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Coinbase": {
 "ats": "greenhouse",
@@ -132,7 +132,7 @@
 },
 "Confluent": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Constructor": {
 "ats": "ashby",
@@ -148,7 +148,7 @@
 },
 "Darwinbox": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Databricks": {
 "ats": "greenhouse",
@@ -196,7 +196,7 @@
 },
 "Dream11": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Druva": {
 "ats": "greenhouse",
@@ -216,7 +216,7 @@
 },
 "Exotel": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Faire": {
 "ats": "greenhouse",
@@ -272,15 +272,15 @@
 },
 "Gupshup": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Harness": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Hasura": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Hevo Data": {
 "ats": "lever",
@@ -296,11 +296,11 @@
 },
 "INDmoney": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Icertis": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "InMobi": {
 "ats": "greenhouse",
@@ -310,7 +310,7 @@
 },
 "Innovaccer": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Intrado": {
 "ats": null,
@@ -318,7 +318,7 @@
 },
 "Intuit": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Jenius Bank": {
 "ats": null,
@@ -326,11 +326,11 @@
 },
 "Jupiter": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Juspay": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Kapture CX": {
 "ats": null,
@@ -338,11 +338,11 @@
 },
 "Keka": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "LeadSquared": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Leena AI": {
 "ats": "workable",
@@ -352,7 +352,7 @@
 },
 "Lenskart": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "LogicGate": {
 "ats": "greenhouse",
@@ -390,7 +390,7 @@
 },
 "Nutanix": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Observe.AI": {
 "ats": "greenhouse",
@@ -416,7 +416,7 @@
 },
 "Perfios": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "PhonePe": {
 "ats": null,
@@ -424,7 +424,7 @@
 },
 "Physics Wallah": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Pine Labs": {
 "ats": "greenhouse",
@@ -434,7 +434,7 @@
 },
 "Plivo": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Postman": {
 "ats": null,
@@ -446,7 +446,7 @@
 },
 "Rapido": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Rec Room": {
 "ats": null,
@@ -486,11 +486,11 @@
 },
 "Setu": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "ShareChat": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Shopify": {
 "ats": null,
@@ -520,11 +520,11 @@
 },
 "Spinny": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Sprinklr": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Sprinto": {
 "ats": null,
@@ -570,15 +570,15 @@
 },
 "Udaan": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Ultrahuman": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Uniphore": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Upstart": {
 "ats": "greenhouse",
@@ -594,7 +594,7 @@
 },
 "Urban Company": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "UserGems": {
 "ats": "greenhouse",
@@ -614,7 +614,7 @@
 },
 "Visa": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Vymo": {
 "ats": null,
@@ -648,7 +648,7 @@
 },
 "Yellow.ai": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Zenoti": {
 "ats": "greenhouse",
@@ -658,7 +658,7 @@
 },
 "Zepto": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 },
 "Zeta": {
 "ats": "lever",
@@ -678,7 +678,7 @@
 },
 "smallcase": {
 "ats": null,
-"checked": "2026-12-11"
+"checked": "2026-12-18"
 }
 },
 "discovery_version": 2,
