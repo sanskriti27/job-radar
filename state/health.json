@@ -295,12 +295,12 @@
 "roles": 0
 },
 "rippling:Rippling": {
-"error": null,
+"error": "HTTPError: 403 Client Error: Forbidden",
 "last_ok": "2026-12-18T00:00Z",
 "roles": 750
 },
 "rippling:ThoughtSpot": {
-"error": null,
+"error": "HTTPError: 403 Client Error: Forbidden",
 "last_ok": "2026-12-18T00:00Z",
 "roles": 25
 },
