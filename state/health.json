@@ -285,7 +285,7 @@
 "roles": 0
 },
 "oracle:Uber": {
-"error": null,
+"error": "HTTPError: 503 Server Error: Service Unavailable",
 "last_ok": "2026-12-19T09:00Z",
 "roles": 200
 },
