@@ -85,7 +85,7 @@
 "roles": 0
 },
 "greenhouse:Abnormal Security": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": "NotFound: https://job-boards.greenhouse.io/abnormalsecurity",
 "last_ok": "2026-12-04T16:00Z",
 "roles": 75
 },
@@ -105,32 +105,32 @@
 "roles": 50
 },
 "greenhouse:Cloudflare": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 550
 },
 "greenhouse:Coinbase": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 200
 },
 "greenhouse:Databricks": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 725
 },
 "greenhouse:Datadog": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 375
 },
 "greenhouse:Druva": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 0
 },
 "greenhouse:Elastic": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 300
 },
@@ -140,27 +140,27 @@
 "roles": 50
 },
 "greenhouse:GitLab": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 225
 },
 "greenhouse:Glance": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 25
 },
 "greenhouse:Groww": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 0
 },
 "greenhouse:HighRadius": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 50
 },
 "greenhouse:InMobi": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 50
 },
@@ -170,7 +170,7 @@
 "roles": 0
 },
 "greenhouse:MongoDB": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 450
 },
@@ -180,7 +180,7 @@
 "roles": 0
 },
 "greenhouse:Okta": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 325
 },
@@ -190,27 +190,27 @@
 "roles": 0
 },
 "greenhouse:Razorpay": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 0
 },
 "greenhouse:Rubrik": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 225
 },
 "greenhouse:Slice": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 0
 },
 "greenhouse:Stripe": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 725
 },
 "greenhouse:Twilio": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 100
 },
@@ -240,7 +240,7 @@
 "roles": 50
 },
 "greenhouse:Zscaler": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-20T09:00Z",
 "roles": 325
 },
@@ -355,7 +355,7 @@
 "roles": 0
 },
 "workday:Adobe": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-20T09:00Z",
 "roles": 25
 },
@@ -370,7 +370,7 @@
 "roles": 25
 },
 "workday:PayPal": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-20T09:00Z",
 "roles": 25
 },
