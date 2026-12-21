@@ -340,17 +340,17 @@
 "roles": 25
 },
 "workable:Awesome Motive": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-21T05:00Z",
 "roles": 0
 },
 "workable:DeepSource": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-21T05:00Z",
 "roles": 25
 },
 "workable:Leena AI": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-21T05:00Z",
 "roles": 0
 },
