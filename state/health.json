@@ -147,7 +147,7 @@
 "greenhouse:Glance": {
 "error": null,
 "last_ok": "2026-12-22T06:00Z",
-"roles": 25
+"roles": 0
 },
 "greenhouse:Groww": {
 "error": null,
@@ -370,22 +370,22 @@
 "roles": 25
 },
 "workday:PayPal": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-22T05:00Z",
 "roles": 25
 },
 "workday:Postman": {
 "error": null,
-"last_ok": "2026-12-22T05:00Z",
+"last_ok": "2026-12-22T06:00Z",
 "roles": 25
 },
 "workday:Salesforce": {
 "error": null,
-"last_ok": "2026-12-22T05:00Z",
+"last_ok": "2026-12-22T06:00Z",
 "roles": 25
 },
 "workday:Target": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-22T05:00Z",
 "roles": 25
 }
