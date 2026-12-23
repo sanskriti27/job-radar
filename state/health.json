@@ -107,7 +107,7 @@
 "greenhouse:Cloudflare": {
 "error": null,
 "last_ok": "2026-12-23T09:00Z",
-"roles": 550
+"roles": 525
 },
 "greenhouse:Coinbase": {
 "error": null,
