@@ -207,7 +207,7 @@
 "greenhouse:Stripe": {
 "error": null,
 "last_ok": "2026-12-23T18:00Z",
-"roles": 700
+"roles": 725
 },
 "greenhouse:Twilio": {
 "error": null,
