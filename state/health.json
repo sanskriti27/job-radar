@@ -1,6 +1,6 @@
 {
 "amazon:Amazon": {
-"error": "HTTPError: 504 Server Error: Gateway Timeout",
+"error": null,
 "last_ok": "2026-12-25T11:00Z",
 "roles": 100
 },
