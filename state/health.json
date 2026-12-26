@@ -360,17 +360,17 @@
 "roles": 25
 },
 "workday:Mastercard": {
-"error": "ReadTimeout: HTTPSConnectionPool(host='mastercard.wd1.myworkdayjobs.com', port=4",
+"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
 "last_ok": "2026-12-26T06:00Z",
 "roles": 25
 },
 "workday:NVIDIA": {
-"error": "ReadTimeout: HTTPSConnectionPool(host='nvidia.wd5.myworkdayjobs.com', port=443):",
+"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
 "last_ok": "2026-12-26T05:00Z",
 "roles": 25
 },
 "workday:PayPal": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
 "last_ok": "2026-12-26T06:00Z",
 "roles": 25
 },
