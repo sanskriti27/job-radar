@@ -122,7 +122,7 @@
 "greenhouse:Datadog": {
 "error": null,
 "last_ok": "2026-12-28T17:00Z",
-"roles": 375
+"roles": 350
 },
 "greenhouse:Druva": {
 "error": null,
@@ -355,12 +355,12 @@
 "roles": 0
 },
 "workday:Adobe": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
+"error": null,
 "last_ok": "2026-12-28T17:00Z",
 "roles": 25
 },
 "workday:Mastercard": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2026-12-28T17:00Z",
 "roles": 25
 },
