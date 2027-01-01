@@ -360,7 +360,7 @@
 "roles": 25
 },
 "workday:Mastercard": {
-"error": null,
+"error": "HTTPError: 429 Client Error: Too Many Requests",
 "last_ok": "2027-01-01T14:00Z",
 "roles": 0
 },
