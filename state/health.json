@@ -360,13 +360,13 @@
 "roles": 25
 },
 "workday:Mastercard": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2027-01-02T08:00Z",
+"error": null,
+"last_ok": "2027-01-02T10:00Z",
 "roles": 0
 },
 "workday:NVIDIA": {
-"error": "HTTPError: 429 Client Error: Too Many Requests",
-"last_ok": "2027-01-02T09:00Z",
+"error": null,
+"last_ok": "2027-01-02T10:00Z",
 "roles": 25
 },
 "workday:PayPal": {
